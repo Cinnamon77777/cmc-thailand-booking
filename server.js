@@ -223,7 +223,7 @@ app.post("/api/bookings", async (req, res) => {
         "เวลาจบ",
         "จำนวนชั่วโมง",
         "ราคา/ชั่วโมง",
-        "ราคารวมทั้งหมด",
+        "ราคาทั้งหมด",
         "สถานะ"
       )
       VALUES (
@@ -240,7 +240,7 @@ app.post("/api/bookings", async (req, res) => {
         "เวลาจบ" AS ends_at,
         "จำนวนชั่วโมง" AS duration_hours,
         "ราคา/ชั่วโมง" AS price_per_hour,
-        "ราคารวมทั้งหมด" AS total_price,
+        "ราคาทั้งหมด" AS total_price,
         "สถานะ" AS status,
         "เวลาที่ทำรายการ" AS created_at
       `,
